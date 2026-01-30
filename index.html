@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dev-Detective</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body class="light-theme">
+    <div class="app-container">
+      <header>
+        <h1 class="logo">🕵️‍♂️ Dev-Detective</h1>
+        <button id="theme-btn">
+          <i class="fas fa-moon"></i> <span id="mode-text">DARK</span>
+        </button>
+      </header>
+
+      <div class="search-bar">
+        <i class="fas fa-search search-icon"></i>
+        <input
+          type="text"
+          id="username"
+          placeholder="Enter GitHub username..."
+        />
+        <button id="search-btn">Explore</button>
+      </div>
+
+      <div id="error-msg" class="hidden">User Not Found!</div>
+
+      <main id="profile-card" class="card hidden">
+        <div class="profile-header">
+          <img id="avatar" src="" alt="Avatar" />
+          <div class="user-meta">
+            <h2 id="full-name"></h2>
+            <p id="user-login"></p>
+            <p id="join-date" class="date"></p>
+          </div>
+        </div>
+
+        <p id="bio" class="bio-text"></p>
+
+        <div class="stats-bar">
+          <div class="stat">
+            <span>Repos</span><strong id="repo-count"></strong>
+          </div>
+          <div class="stat">
+            <span>Followers</span><strong id="followers"></strong>
+          </div>
+          <div class="stat">
+            <span>Following</span><strong id="following"></strong>
+          </div>
+        </div>
+
+        <div class="repo-section">
+          <h3><i class="fas fa-code-branch"></i> Latest Repositories</h3>
+          <div id="repo-grid" class="repo-grid"></div>
+        </div>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
